@@ -1,0 +1,1405 @@
+{
+  "foods": [
+    {
+      "id": "001",
+      "name": "鶏もも肉",
+      "nameVariations": ["鶏もも", "もも肉", "チキンもも", "鶏もも肉（皮つき）"],
+      "category": "肉類",
+      "nutritionPer100g": {
+        "id": "001-nutrition",
+        "calories": 200,
+        "protein": 19.0,
+        "fat": 14.0,
+        "carbohydrate": 0.0,
+        "sodium": 0.08
+      }
+    },
+    {
+      "id": "002",
+      "name": "鶏むね肉",
+      "nameVariations": ["むね肉", "チキンむね", "鶏むね"],
+      "category": "肉類",
+      "nutritionPer100g": {
+        "id": "002-nutrition",
+        "calories": 191,
+        "protein": 23.3,
+        "fat": 9.2,
+        "carbohydrate": 0.0,
+        "sodium": 0.05
+      }
+    },
+    {
+      "id": "003",
+      "name": "豚バラ肉",
+      "nameVariations": ["バラ肉", "豚バラ", "バラ"],
+      "category": "肉類",
+      "nutritionPer100g": {
+        "id": "003-nutrition",
+        "calories": 386,
+        "protein": 14.2,
+        "fat": 34.6,
+        "carbohydrate": 0.1,
+        "sodium": 0.05
+      }
+    },
+    {
+      "id": "004",
+      "name": "豚ロース肉",
+      "nameVariations": ["ロース肉", "豚ロース", "ロース"],
+      "category": "肉類",
+      "nutritionPer100g": {
+        "id": "004-nutrition",
+        "calories": 263,
+        "protein": 19.3,
+        "fat": 19.2,
+        "carbohydrate": 0.2,
+        "sodium": 0.05
+      }
+    },
+    {
+      "id": "005",
+      "name": "牛もも肉",
+      "nameVariations": ["牛もも", "牛肉もも", "もも肉（牛肉）"],
+      "category": "肉類",
+      "nutritionPer100g": {
+        "id": "005-nutrition",
+        "calories": 209,
+        "protein": 21.3,
+        "fat": 12.2,
+        "carbohydrate": 0.0,
+        "sodium": 0.05
+      }
+    },
+    {
+      "id": "006",
+      "name": "卵",
+      "nameVariations": ["たまご", "鶏卵", "玉子"],
+      "category": "卵類",
+      "nutritionPer100g": {
+        "id": "006-nutrition",
+        "calories": 151,
+        "protein": 12.3,
+        "fat": 10.3,
+        "carbohydrate": 0.3,
+        "sodium": 0.13
+      }
+    },
+    {
+      "id": "007",
+      "name": "白米",
+      "nameVariations": ["ご飯", "米", "白ご飯", "ごはん"],
+      "category": "穀類",
+      "nutritionPer100g": {
+        "id": "007-nutrition",
+        "calories": 168,
+        "protein": 2.5,
+        "fat": 0.3,
+        "carbohydrate": 37.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "008",
+      "name": "じゃがいも",
+      "nameVariations": ["ジャガイモ", "馬鈴薯"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "008-nutrition",
+        "calories": 76,
+        "protein": 1.6,
+        "fat": 0.1,
+        "carbohydrate": 17.6,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "009",
+      "name": "玉ねぎ",
+      "nameVariations": ["タマネギ", "たまねぎ", "オニオン"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "009-nutrition",
+        "calories": 37,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carbohydrate": 8.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "010",
+      "name": "にんじん",
+      "nameVariations": ["ニンジン", "人参"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "010-nutrition",
+        "calories": 37,
+        "protein": 0.6,
+        "fat": 0.1,
+        "carbohydrate": 9.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "011",
+      "name": "キャベツ",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "011-nutrition",
+        "calories": 23,
+        "protein": 1.3,
+        "fat": 0.2,
+        "carbohydrate": 5.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "012",
+      "name": "トマト",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "012-nutrition",
+        "calories": 19,
+        "protein": 0.7,
+        "fat": 0.1,
+        "carbohydrate": 4.7,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "013",
+      "name": "きゅうり",
+      "nameVariations": ["キュウリ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "013-nutrition",
+        "calories": 14,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carbohydrate": 3.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "014",
+      "name": "なす",
+      "nameVariations": ["ナス", "茄子"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "014-nutrition",
+        "calories": 22,
+        "protein": 1.1,
+        "fat": 0.1,
+        "carbohydrate": 5.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "015",
+      "name": "ピーマン",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "015-nutrition",
+        "calories": 22,
+        "protein": 0.9,
+        "fat": 0.2,
+        "carbohydrate": 5.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "016",
+      "name": "ほうれん草",
+      "nameVariations": ["ホウレンソウ", "ほうれんそう"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "016-nutrition",
+        "calories": 20,
+        "protein": 2.2,
+        "fat": 0.4,
+        "carbohydrate": 2.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "017",
+      "name": "ブロッコリー",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "017-nutrition",
+        "calories": 33,
+        "protein": 4.3,
+        "fat": 0.5,
+        "carbohydrate": 5.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "018",
+      "name": "もやし",
+      "nameVariations": ["モヤシ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "018-nutrition",
+        "calories": 14,
+        "protein": 1.7,
+        "fat": 0.1,
+        "carbohydrate": 2.6,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "019",
+      "name": "豆腐",
+      "nameVariations": ["とうふ"],
+      "category": "豆類",
+      "nutritionPer100g": {
+        "id": "019-nutrition",
+        "calories": 72,
+        "protein": 6.6,
+        "fat": 4.2,
+        "carbohydrate": 1.6,
+        "sodium": 0.01
+      }
+    },
+    {
+      "id": "020",
+      "name": "納豆",
+      "nameVariations": [],
+      "category": "豆類",
+      "nutritionPer100g": {
+        "id": "020-nutrition",
+        "calories": 200,
+        "protein": 16.5,
+        "fat": 10.0,
+        "carbohydrate": 12.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "021",
+      "name": "さば",
+      "nameVariations": ["サバ", "鯖"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "021-nutrition",
+        "calories": 247,
+        "protein": 20.6,
+        "fat": 16.8,
+        "carbohydrate": 0.3,
+        "sodium": 0.1
+      }
+    },
+    {
+      "id": "022",
+      "name": "さんま",
+      "nameVariations": ["サンマ", "秋刀魚"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "022-nutrition",
+        "calories": 310,
+        "protein": 18.5,
+        "fat": 24.6,
+        "carbohydrate": 0.1,
+        "sodium": 0.1
+      }
+    },
+    {
+      "id": "023",
+      "name": "鮭",
+      "nameVariations": ["サケ", "しゃけ", "サーモン"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "023-nutrition",
+        "calories": 138,
+        "protein": 22.3,
+        "fat": 4.5,
+        "carbohydrate": 0.1,
+        "sodium": 0.08
+      }
+    },
+    {
+      "id": "024",
+      "name": "マグロ",
+      "nameVariations": ["まぐろ", "ツナ"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "024-nutrition",
+        "calories": 125,
+        "protein": 26.4,
+        "fat": 1.4,
+        "carbohydrate": 0.1,
+        "sodium": 0.05
+      }
+    },
+    {
+      "id": "025",
+      "name": "えび",
+      "nameVariations": ["エビ", "海老"],
+      "category": "魚介類",
+      "nutritionPer100g": {
+        "id": "025-nutrition",
+        "calories": 84,
+        "protein": 18.1,
+        "fat": 0.6,
+        "carbohydrate": 0.1,
+        "sodium": 0.3
+      }
+    },
+    {
+      "id": "026",
+      "name": "いか",
+      "nameVariations": ["イカ", "烏賊"],
+      "category": "魚介類",
+      "nutritionPer100g": {
+        "id": "026-nutrition",
+        "calories": 88,
+        "protein": 18.1,
+        "fat": 1.2,
+        "carbohydrate": 0.1,
+        "sodium": 0.3
+      }
+    },
+    {
+      "id": "027",
+      "name": "牛乳",
+      "nameVariations": ["ミルク"],
+      "category": "乳製品",
+      "nutritionPer100g": {
+        "id": "027-nutrition",
+        "calories": 67,
+        "protein": 3.3,
+        "fat": 3.8,
+        "carbohydrate": 4.8,
+        "sodium": 0.05
+      }
+    },
+    {
+      "id": "028",
+      "name": "チーズ",
+      "nameVariations": ["プロセスチーズ"],
+      "category": "乳製品",
+      "nutritionPer100g": {
+        "id": "028-nutrition",
+        "calories": 339,
+        "protein": 22.7,
+        "fat": 26.0,
+        "carbohydrate": 1.3,
+        "sodium": 1.1
+      }
+    },
+    {
+      "id": "029",
+      "name": "バター",
+      "nameVariations": [],
+      "category": "油脂類",
+      "nutritionPer100g": {
+        "id": "029-nutrition",
+        "calories": 745,
+        "protein": 0.5,
+        "fat": 81.0,
+        "carbohydrate": 0.2,
+        "sodium": 0.01
+      }
+    },
+    {
+      "id": "030",
+      "name": "サラダ油",
+      "nameVariations": ["植物油", "食用油"],
+      "category": "油脂類",
+      "nutritionPer100g": {
+        "id": "030-nutrition",
+        "calories": 921,
+        "protein": 0.0,
+        "fat": 100.0,
+        "carbohydrate": 0.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "031",
+      "name": "しょうゆ",
+      "nameVariations": ["醤油", "しょう油"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "031-nutrition",
+        "calories": 71,
+        "protein": 7.7,
+        "fat": 0.0,
+        "carbohydrate": 10.1,
+        "sodium": 5.8
+      }
+    },
+    {
+      "id": "032",
+      "name": "みそ",
+      "nameVariations": ["味噌", "味みそ"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "032-nutrition",
+        "calories": 192,
+        "protein": 12.5,
+        "fat": 6.9,
+        "carbohydrate": 26.5,
+        "sodium": 4.9
+      }
+    },
+    {
+      "id": "033",
+      "name": "砂糖",
+      "nameVariations": ["さとう"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "033-nutrition",
+        "calories": 384,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbohydrate": 99.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "034",
+      "name": "塩",
+      "nameVariations": ["しお"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "034-nutrition",
+        "calories": 0,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbohydrate": 0.0,
+        "sodium": 39.0
+      }
+    },
+    {
+      "id": "035",
+      "name": "パン",
+      "nameVariations": ["食パン", "パン（食パン）"],
+      "category": "穀類",
+      "nutritionPer100g": {
+        "id": "035-nutrition",
+        "calories": 264,
+        "protein": 9.3,
+        "fat": 4.2,
+        "carbohydrate": 46.7,
+        "sodium": 0.5
+      }
+    },
+    {
+      "id": "036",
+      "name": "うどん",
+      "nameVariations": ["うどん（ゆで）"],
+      "category": "穀類",
+      "nutritionPer100g": {
+        "id": "036-nutrition",
+        "calories": 105,
+        "protein": 2.6,
+        "fat": 0.1,
+        "carbohydrate": 21.6,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "037",
+      "name": "そば",
+      "nameVariations": ["そば（ゆで）"],
+      "category": "穀類",
+      "nutritionPer100g": {
+        "id": "037-nutrition",
+        "calories": 132,
+        "protein": 4.8,
+        "fat": 0.5,
+        "carbohydrate": 26.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "038",
+      "name": "パスタ",
+      "nameVariations": ["スパゲッティ", "マカロニ"],
+      "category": "穀類",
+      "nutritionPer100g": {
+        "id": "038-nutrition",
+        "calories": 149,
+        "protein": 5.2,
+        "fat": 1.1,
+        "carbohydrate": 28.4,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "039",
+      "name": "きのこ",
+      "nameVariations": ["しいたけ", "しめじ", "えのき", "まいたけ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "039-nutrition",
+        "calories": 18,
+        "protein": 3.0,
+        "fat": 0.3,
+        "carbohydrate": 4.9,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "040",
+      "name": "わかめ",
+      "nameVariations": ["ワカメ", "若布"],
+      "category": "海藻類",
+      "nutritionPer100g": {
+        "id": "040-nutrition",
+        "calories": 16,
+        "protein": 1.9,
+        "fat": 0.2,
+        "carbohydrate": 5.9,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "041",
+      "name": "ひじき",
+      "nameVariations": ["ヒジキ"],
+      "category": "海藻類",
+      "nutritionPer100g": {
+        "id": "041-nutrition",
+        "calories": 139,
+        "protein": 10.6,
+        "fat": 1.3,
+        "carbohydrate": 56.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "042",
+      "name": "こんにゃく",
+      "nameVariations": ["コンニャク", "蒟蒻"],
+      "category": "その他",
+      "nutritionPer100g": {
+        "id": "042-nutrition",
+        "calories": 5,
+        "protein": 0.1,
+        "fat": 0.1,
+        "carbohydrate": 2.3,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "043",
+      "name": "もずく",
+      "nameVariations": ["モズク"],
+      "category": "海藻類",
+      "nutritionPer100g": {
+        "id": "043-nutrition",
+        "calories": 4,
+        "protein": 0.2,
+        "fat": 0.0,
+        "carbohydrate": 1.4,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "044",
+      "name": "レタス",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "044-nutrition",
+        "calories": 12,
+        "protein": 0.6,
+        "fat": 0.1,
+        "carbohydrate": 2.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "045",
+      "name": "白菜",
+      "nameVariations": ["ハクサイ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "045-nutrition",
+        "calories": 14,
+        "protein": 1.3,
+        "fat": 0.1,
+        "carbohydrate": 3.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "046",
+      "name": "大根",
+      "nameVariations": ["だいこん", "ダイコン"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "046-nutrition",
+        "calories": 18,
+        "protein": 0.5,
+        "fat": 0.1,
+        "carbohydrate": 4.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "047",
+      "name": "かぼちゃ",
+      "nameVariations": ["カボチャ", "南瓜"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "047-nutrition",
+        "calories": 91,
+        "protein": 1.9,
+        "fat": 0.3,
+        "carbohydrate": 20.6,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "048",
+      "name": "さつまいも",
+      "nameVariations": ["サツマイモ", "薩摩芋"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "048-nutrition",
+        "calories": 132,
+        "protein": 1.2,
+        "fat": 0.2,
+        "carbohydrate": 31.5,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "049",
+      "name": "さといも",
+      "nameVariations": ["サトイモ", "里芋"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "049-nutrition",
+        "calories": 58,
+        "protein": 1.5,
+        "fat": 0.1,
+        "carbohydrate": 13.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "050",
+      "name": "ごぼう",
+      "nameVariations": ["ゴボウ", "牛蒡"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "050-nutrition",
+        "calories": 65,
+        "protein": 1.8,
+        "fat": 0.1,
+        "carbohydrate": 15.4,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "051",
+      "name": "れんこん",
+      "nameVariations": ["レンコン", "蓮根"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "051-nutrition",
+        "calories": 66,
+        "protein": 1.9,
+        "fat": 0.1,
+        "carbohydrate": 15.5,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "052",
+      "name": "ねぎ",
+      "nameVariations": ["ネギ", "長ねぎ", "長ネギ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "052-nutrition",
+        "calories": 28,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carbohydrate": 6.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "053",
+      "name": "にんにく",
+      "nameVariations": ["ニンニク", "大蒜"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "053-nutrition",
+        "calories": 134,
+        "protein": 6.2,
+        "fat": 0.6,
+        "carbohydrate": 28.4,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "054",
+      "name": "しょうが",
+      "nameVariations": ["ショウガ", "生姜"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "054-nutrition",
+        "calories": 30,
+        "protein": 0.9,
+        "fat": 0.3,
+        "carbohydrate": 6.5,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "055",
+      "name": "みかん",
+      "nameVariations": ["ミカン", "温州みかん"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "055-nutrition",
+        "calories": 45,
+        "protein": 0.7,
+        "fat": 0.1,
+        "carbohydrate": 11.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "056",
+      "name": "りんご",
+      "nameVariations": ["リンゴ", "林檎"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "056-nutrition",
+        "calories": 54,
+        "protein": 0.2,
+        "fat": 0.1,
+        "carbohydrate": 14.1,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "057",
+      "name": "バナナ",
+      "nameVariations": [],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "057-nutrition",
+        "calories": 86,
+        "protein": 1.1,
+        "fat": 0.2,
+        "carbohydrate": 21.4,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "058",
+      "name": "いちご",
+      "nameVariations": ["イチゴ", "苺"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "058-nutrition",
+        "calories": 34,
+        "protein": 0.9,
+        "fat": 0.1,
+        "carbohydrate": 8.5,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "059",
+      "name": "鶏がらスープ",
+      "nameVariations": ["チキンスープ", "鶏ガラスープ"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "059-nutrition",
+        "calories": 5,
+        "protein": 0.3,
+        "fat": 0.1,
+        "carbohydrate": 0.5,
+        "sodium": 2.0
+      }
+    },
+    {
+      "id": "060",
+      "name": "コンソメ",
+      "nameVariations": ["コンソメスープ"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "060-nutrition",
+        "calories": 15,
+        "protein": 1.0,
+        "fat": 0.0,
+        "carbohydrate": 2.5,
+        "sodium": 2.5
+      }
+    },
+    {
+      "id": "061",
+      "name": "みりん",
+      "nameVariations": ["味醂"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "061-nutrition",
+        "calories": 241,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbohydrate": 54.5,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "062",
+      "name": "酒",
+      "nameVariations": ["料理酒", "日本酒"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "062-nutrition",
+        "calories": 103,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbohydrate": 0.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "063",
+      "name": "酢",
+      "nameVariations": ["す", "米酢"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "063-nutrition",
+        "calories": 25,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbohydrate": 4.7,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "064",
+      "name": "ごま油",
+      "nameVariations": ["ゴマ油", "胡麻油"],
+      "category": "油脂類",
+      "nutritionPer100g": {
+        "id": "064-nutrition",
+        "calories": 921,
+        "protein": 0.0,
+        "fat": 100.0,
+        "carbohydrate": 0.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "065",
+      "name": "オリーブオイル",
+      "nameVariations": ["オリーブ油"],
+      "category": "油脂類",
+      "nutritionPer100g": {
+        "id": "065-nutrition",
+        "calories": 921,
+        "protein": 0.0,
+        "fat": 100.0,
+        "carbohydrate": 0.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "066",
+      "name": "マヨネーズ",
+      "nameVariations": ["マヨ"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "066-nutrition",
+        "calories": 703,
+        "protein": 1.2,
+        "fat": 75.3,
+        "carbohydrate": 1.7,
+        "sodium": 0.8
+      }
+    },
+    {
+      "id": "067",
+      "name": "ケチャップ",
+      "nameVariations": [],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "067-nutrition",
+        "calories": 112,
+        "protein": 1.7,
+        "fat": 0.3,
+        "carbohydrate": 25.8,
+        "sodium": 1.0
+      }
+    },
+    {
+      "id": "068",
+      "name": "ウスターソース",
+      "nameVariations": ["ソース"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "068-nutrition",
+        "calories": 132,
+        "protein": 1.5,
+        "fat": 0.0,
+        "carbohydrate": 30.8,
+        "sodium": 2.0
+      }
+    },
+    {
+      "id": "069",
+      "name": "トウガラシ",
+      "nameVariations": ["唐辛子", "チリ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "069-nutrition",
+        "calories": 96,
+        "protein": 3.6,
+        "fat": 1.2,
+        "carbohydrate": 21.3,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "070",
+      "name": "こしょう",
+      "nameVariations": ["コショウ", "胡椒"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "070-nutrition",
+        "calories": 357,
+        "protein": 10.4,
+        "fat": 3.3,
+        "carbohydrate": 63.9,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "071",
+      "name": "カレー粉",
+      "nameVariations": ["カレールー"],
+      "category": "調味料",
+      "nutritionPer100g": {
+        "id": "071-nutrition",
+        "calories": 325,
+        "protein": 14.3,
+        "fat": 14.1,
+        "carbohydrate": 44.4,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "072",
+      "name": "わかめ（乾燥）",
+      "nameVariations": ["乾燥わかめ"],
+      "category": "海藻類",
+      "nutritionPer100g": {
+        "id": "072-nutrition",
+        "calories": 138,
+        "protein": 15.8,
+        "fat": 1.3,
+        "carbohydrate": 41.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "073",
+      "name": "ひじき（乾燥）",
+      "nameVariations": ["乾燥ひじき"],
+      "category": "海藻類",
+      "nutritionPer100g": {
+        "id": "073-nutrition",
+        "calories": 139,
+        "protein": 10.6,
+        "fat": 1.3,
+        "carbohydrate": 56.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "074",
+      "name": "しらす",
+      "nameVariations": ["シラス", "ちりめんじゃこ"],
+      "category": "魚介類",
+      "nutritionPer100g": {
+        "id": "074-nutrition",
+        "calories": 113,
+        "protein": 23.0,
+        "fat": 1.3,
+        "carbohydrate": 0.0,
+        "sodium": 1.3
+      }
+    },
+    {
+      "id": "075",
+      "name": "あさり",
+      "nameVariations": ["アサリ"],
+      "category": "魚介類",
+      "nutritionPer100g": {
+        "id": "075-nutrition",
+        "calories": 30,
+        "protein": 6.0,
+        "fat": 0.3,
+        "carbohydrate": 0.4,
+        "sodium": 0.9
+      }
+    },
+    {
+      "id": "076",
+      "name": "しめじ",
+      "nameVariations": ["シメジ", "ぶなしめじ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "076-nutrition",
+        "calories": 18,
+        "protein": 2.7,
+        "fat": 0.5,
+        "carbohydrate": 4.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "077",
+      "name": "しいたけ",
+      "nameVariations": ["シイタケ", "椎茸"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "077-nutrition",
+        "calories": 18,
+        "protein": 3.0,
+        "fat": 0.4,
+        "carbohydrate": 4.9,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "078",
+      "name": "えのき",
+      "nameVariations": ["エノキ", "えのきたけ"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "078-nutrition",
+        "calories": 22,
+        "protein": 2.7,
+        "fat": 0.2,
+        "carbohydrate": 7.6,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "079",
+      "name": "まいたけ",
+      "nameVariations": ["マイタケ", "舞茸"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "079-nutrition",
+        "calories": 16,
+        "protein": 2.0,
+        "fat": 0.5,
+        "carbohydrate": 4.9,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "080",
+      "name": "なめこ",
+      "nameVariations": ["ナメコ", "滑子"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "080-nutrition",
+        "calories": 15,
+        "protein": 1.8,
+        "fat": 0.2,
+        "carbohydrate": 4.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "081",
+      "name": "オクラ",
+      "nameVariations": ["おくら"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "081-nutrition",
+        "calories": 30,
+        "protein": 2.1,
+        "fat": 0.2,
+        "carbohydrate": 7.6,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "082",
+      "name": "ズッキーニ",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "082-nutrition",
+        "calories": 14,
+        "protein": 1.3,
+        "fat": 0.1,
+        "carbohydrate": 2.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "083",
+      "name": "アボカド",
+      "nameVariations": [],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "083-nutrition",
+        "calories": 187,
+        "protein": 2.5,
+        "fat": 18.7,
+        "carbohydrate": 6.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "084",
+      "name": "レモン",
+      "nameVariations": [],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "084-nutrition",
+        "calories": 29,
+        "protein": 1.0,
+        "fat": 0.3,
+        "carbohydrate": 9.3,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "085",
+      "name": "グレープフルーツ",
+      "nameVariations": [],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "085-nutrition",
+        "calories": 38,
+        "protein": 0.9,
+        "fat": 0.1,
+        "carbohydrate": 9.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "086",
+      "name": "キウイ",
+      "nameVariations": ["キウイフルーツ"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "086-nutrition",
+        "calories": 53,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carbohydrate": 13.5,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "087",
+      "name": "ぶどう",
+      "nameVariations": ["ブドウ", "葡萄"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "087-nutrition",
+        "calories": 59,
+        "protein": 0.4,
+        "fat": 0.1,
+        "carbohydrate": 15.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "088",
+      "name": "さけ（塩鮭）",
+      "nameVariations": ["塩鮭", "しおざけ"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "088-nutrition",
+        "calories": 177,
+        "protein": 23.5,
+        "fat": 7.2,
+        "carbohydrate": 0.1,
+        "sodium": 1.3
+      }
+    },
+    {
+      "id": "089",
+      "name": "たら",
+      "nameVariations": ["タラ", "鱈"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "089-nutrition",
+        "calories": 77,
+        "protein": 17.6,
+        "fat": 0.2,
+        "carbohydrate": 0.1,
+        "sodium": 0.1
+      }
+    },
+    {
+      "id": "090",
+      "name": "あじ",
+      "nameVariations": ["アジ", "鯵"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "090-nutrition",
+        "calories": 126,
+        "protein": 19.7,
+        "fat": 4.5,
+        "carbohydrate": 0.1,
+        "sodium": 0.1
+      }
+    },
+    {
+      "id": "091",
+      "name": "いわし",
+      "nameVariations": ["イワシ", "鰯"],
+      "category": "魚類",
+      "nutritionPer100g": {
+        "id": "091-nutrition",
+        "calories": 169,
+        "protein": 19.8,
+        "fat": 9.2,
+        "carbohydrate": 0.1,
+        "sodium": 0.1
+      }
+    },
+    {
+      "id": "092",
+      "name": "あさり（水煮）",
+      "nameVariations": ["水煮あさり"],
+      "category": "魚介類",
+      "nutritionPer100g": {
+        "id": "092-nutrition",
+        "calories": 30,
+        "protein": 6.0,
+        "fat": 0.3,
+        "carbohydrate": 0.4,
+        "sodium": 0.9
+      }
+    },
+    {
+      "id": "093",
+      "name": "ししとう",
+      "nameVariations": ["シシトウ", "獅子唐"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "093-nutrition",
+        "calories": 27,
+        "protein": 1.1,
+        "fat": 0.2,
+        "carbohydrate": 5.9,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "094",
+      "name": "しそ",
+      "nameVariations": ["シソ", "大葉"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "094-nutrition",
+        "calories": 37,
+        "protein": 3.9,
+        "fat": 0.6,
+        "carbohydrate": 7.3,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "095",
+      "name": "みつば",
+      "nameVariations": ["ミツバ", "三つ葉"],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "095-nutrition",
+        "calories": 20,
+        "protein": 1.5,
+        "fat": 0.1,
+        "carbohydrate": 4.3,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "096",
+      "name": "パセリ",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "096-nutrition",
+        "calories": 44,
+        "protein": 3.7,
+        "fat": 1.0,
+        "carbohydrate": 7.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "097",
+      "name": "バジル",
+      "nameVariations": [],
+      "category": "野菜類",
+      "nutritionPer100g": {
+        "id": "097-nutrition",
+        "calories": 24,
+        "protein": 2.5,
+        "fat": 0.6,
+        "carbohydrate": 4.0,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "098",
+      "name": "オレンジ",
+      "nameVariations": [],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "098-nutrition",
+        "calories": 39,
+        "protein": 0.9,
+        "fat": 0.1,
+        "carbohydrate": 9.8,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "099",
+      "name": "ぶどう（巨峰）",
+      "nameVariations": ["巨峰"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "099-nutrition",
+        "calories": 59,
+        "protein": 0.4,
+        "fat": 0.1,
+        "carbohydrate": 15.2,
+        "sodium": 0.0
+      }
+    },
+    {
+      "id": "100",
+      "name": "もも",
+      "nameVariations": ["モモ", "桃"],
+      "category": "果物類",
+      "nutritionPer100g": {
+        "id": "100-nutrition",
+        "calories": 40,
+        "protein": 0.6,
+        "fat": 0.1,
+        "carbohydrate": 10.2,
+        "sodium": 0.0
+      }
+    }
+  ]
+}
+
