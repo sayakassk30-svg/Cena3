@@ -104,9 +104,9 @@ class RecipeRepository: RecipeRepositoryProtocol {
         let oyakodonIngredients = [
             Ingredient(name: "鶏もも肉", amount: 200, unit: "g", foodId: "001"),
             Ingredient(name: "玉ねぎ", amount: 100, unit: "g", foodId: "009"),
-            Ingredient(name: "卵", amount: 2, unit: "個", foodId: "006"),
-            Ingredient(name: "しょうゆ", amount: 2, unit: "大さじ", foodId: "031"),
-            Ingredient(name: "みりん", amount: 1, unit: "大さじ", foodId: "061"),
+            Ingredient(name: "卵", amount: 100, unit: "g", foodId: "006"),
+            Ingredient(name: "しょうゆ", amount: 36, unit: "g", foodId: "031"),
+            Ingredient(name: "みりん", amount: 18, unit: "g", foodId: "061"),
             Ingredient(name: "白米", amount: 200, unit: "g", foodId: "007")
         ]
         let oyakodonNutrition = calculator.calculateNutrition(ingredients: oyakodonIngredients)

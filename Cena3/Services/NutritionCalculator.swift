@@ -67,8 +67,11 @@ class NutritionCalculator: NutritionCalculatorProtocol {
             amountInGrams = unitConverter.convertTablespoonToGrams(amount: ingredient.amount, ingredient: ingredient.name)
         } else if lowerUnit.contains("小さじ") || lowerUnit.contains("小匙") {
             amountInGrams = unitConverter.convertTeaspoonToGrams(amount: ingredient.amount, ingredient: ingredient.name)
+        } else if lowerUnit == "個" || lowerUnit == "枚" || lowerUnit == "本" {
+            // 「個」単位の場合は食材名を渡す
+            amountInGrams = unitConverter.convertPieceToGrams(amount: ingredient.amount, ingredient: ingredient.name)
         } else {
-            amountInGrams = unitConverter.convertToGrams(amount: ingredient.amount, unit: ingredient.unit)
+            amountInGrams = unitConverter.convertToGrams(amount: ingredient.amount, unit: ingredient.unit, ingredient: ingredient.name)
         }
         
         // 100gあたりの栄養価から指定量の栄養価を計算

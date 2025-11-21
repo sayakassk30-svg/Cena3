@@ -59,7 +59,7 @@ struct HomeView: View {
                         .padding(.vertical, 40)
                         .background(
                             LinearGradient(
-                                colors: [Color.green, Color.green.opacity(0.7)],
+                                colors: [Color.yellow, Color.purple.opacity(0.6)],
                                 startPoint: .topLeading,
                                 endPoint: .bottomTrailing
                             )
@@ -107,12 +107,12 @@ struct HomeView: View {
                     }
                     
                     // 最近のレシピ
-                    if !viewModel.recentRecipes.isEmpty {
-                        VStack(alignment: .leading, spacing: 12) {
-                            Text("最近閲覧したレシピ")
-                                .font(.headline)
-                                .padding(.horizontal)
-                            
+                    VStack(alignment: .leading, spacing: 12) {
+                        Text("最近閲覧したレシピ")
+                            .font(.headline)
+                            .padding(.horizontal)
+                        
+                        if !viewModel.recentRecipes.isEmpty {
                             ScrollView(.horizontal, showsIndicators: false) {
                                 HStack(spacing: 16) {
                                     ForEach(viewModel.recentRecipes.prefix(3)) { recipe in
@@ -124,6 +124,13 @@ struct HomeView: View {
                                 }
                                 .padding(.horizontal)
                             }
+                        } else {
+                            Text("最近みたレシピはありません")
+                                .font(.subheadline)
+                                .foregroundColor(.secondary)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .padding(.horizontal)
+                                .padding(.vertical, 8)
                         }
                     }
                 }
@@ -271,9 +278,9 @@ class HomeViewModel: ObservableObject {
     }
     
     func loadData() {
-        // 今日の栄養記録を取得
+        // 今日の栄養記録を取得（データが存在しない場合は空のDailyNutritionを作成）
         let today = Date()
-        dailyNutrition = nutritionRepository.getDailyNutrition(for: today)
+        dailyNutrition = nutritionRepository.getDailyNutrition(for: today) ?? DailyNutrition(date: today)
         
         // 最近のレシピを取得（お気に入りから）
         let preferences = userPreferencesRepository.getPreferences()

@@ -14,7 +14,7 @@ struct CookingModeView: View {
     @State private var showTimer: Bool = false
     @State private var showCompletionAlert: Bool = false
     
-    private let nutritionRepository = NutritionRepository()
+    private let nutritionRepository = NutritionRepository.shared
     
     var currentStep: CookingStep? {
         guard currentStepIndex < recipe.steps.count else { return nil }
@@ -25,7 +25,7 @@ struct CookingModeView: View {
         VStack(spacing: 0) {
             // 進捗インジケータ
             HStack {
-                Button("戻る") {
+                Button("一覧に戻る") {
                     dismiss()
                 }
                 .padding()
@@ -51,7 +51,7 @@ struct CookingModeView: View {
                     .frame(height: 4)
                     .overlay(
                         Rectangle()
-                            .fill(Color.blue)
+                            .fill(Color.brown)
                             .frame(width: geometry.size.width * CGFloat(currentStepIndex + 1) / CGFloat(recipe.steps.count))
                         , alignment: .leading
                     )

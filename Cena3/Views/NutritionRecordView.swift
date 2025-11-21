@@ -311,7 +311,7 @@ class NutritionRecordViewModel: ObservableObject {
     
     private let nutritionRepository: NutritionRepositoryProtocol
     
-    init(nutritionRepository: NutritionRepositoryProtocol = NutritionRepository()) {
+    init(nutritionRepository: NutritionRepositoryProtocol = NutritionRepository.shared) {
         self.nutritionRepository = nutritionRepository
     }
     

@@ -270,7 +270,7 @@ class MealSuggestionViewModel: ObservableObject {
     
     init(
         recipeRepository: RecipeRepositoryProtocol = RecipeRepository(),
-        nutritionRepository: NutritionRepositoryProtocol = NutritionRepository(),
+        nutritionRepository: NutritionRepositoryProtocol = NutritionRepository.shared,
         userPreferencesRepository: UserPreferencesRepositoryProtocol = UserPreferencesRepository()
     ) {
         self.recipeRepository = recipeRepository

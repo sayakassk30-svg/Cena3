@@ -15,6 +15,8 @@ protocol NutritionRepositoryProtocol {
 }
 
 class NutritionRepository: NutritionRepositoryProtocol {
+    static let shared = NutritionRepository()
+    
     private var dailyNutritions: [DailyNutrition] = []
     
     init() {
