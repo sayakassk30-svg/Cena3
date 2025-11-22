@@ -11,7 +11,6 @@ struct CookingModeView: View {
     let recipe: Recipe
     @Environment(\.dismiss) var dismiss
     @State private var currentStepIndex: Int = 0
-    @State private var showTimer: Bool = false
     @State private var showCompletionAlert: Bool = false
     
     private let nutritionRepository = NutritionRepository.shared
@@ -23,6 +22,17 @@ struct CookingModeView: View {
     
     var body: some View {
         VStack(spacing: 0) {
+            // 料理名表示（常に上部に表示）
+                        HStack {
+                            Text(recipe.title)
+                                .font(.title2)
+                                .fontWeight(.bold)
+                                .padding(.horizontal)
+                                .padding(.vertical, 12)
+                        }
+                        .frame(maxWidth: .infinity)
+                        .background(Color(.systemBackground))
+            
             // 進捗インジケータ
             HStack {
                 Button("一覧に戻る") {
@@ -101,11 +111,11 @@ struct CookingModeView: View {
                 }) {
                     HStack {
                         Image(systemName: "chevron.left")
-                        Text("前へ")
+                        //Text("前へ")
                     }
                     .frame(maxWidth: .infinity)
                     .padding()
-                    .background(currentStepIndex > 0 ? Color.blue : Color.gray.opacity(0.3))
+                    .background(currentStepIndex > 0 ? Color.brown.opacity(0.5) : Color.gray.opacity(0.3))
                     .foregroundColor(currentStepIndex > 0 ? .white : .gray)
                     .cornerRadius(12)
                 }
@@ -125,16 +135,17 @@ struct CookingModeView: View {
                     }
                     .frame(maxWidth: .infinity)
                     .padding()
-                    .background(Color.green)
+                    .background(Color.brown.opacity(0.9))
                     .foregroundColor(.white)
-                    .cornerRadius(12)
+                    //.cornerRadius(12)
+                    .clipShape(Circle())
                 }
             }
             .padding()
             .background(Color(.systemBackground))
         }
         .navigationBarHidden(true)
-        .alert("調理完了", isPresented: $showCompletionAlert) {
+        .alert("調理完了!", isPresented: $showCompletionAlert) {
             Button("記録に追加") {
                 addToNutritionRecord()
                 dismiss()

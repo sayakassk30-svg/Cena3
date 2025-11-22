@@ -132,8 +132,8 @@ class RecipeRepository: RecipeRepositoryProtocol {
             Ingredient(name: "牛もも肉", amount: 200, unit: "g", foodId: "005"),
             Ingredient(name: "玉ねぎ", amount: 100, unit: "g", foodId: "009"),
             Ingredient(name: "パン", amount: 50, unit: "g", foodId: "035"),
-            Ingredient(name: "卵", amount: 1, unit: "個", foodId: "006"),
-            Ingredient(name: "サラダ油", amount: 1, unit: "大さじ", foodId: "030")
+            Ingredient(name: "卵", amount: 50, unit: "g", foodId: "006"),
+            Ingredient(name: "サラダ油", amount: 10, unit: "g", foodId: "030")
         ]
         let hamburgerNutrition = calculator.calculateNutrition(ingredients: hamburgerIngredients)
         let hamburger = Recipe(

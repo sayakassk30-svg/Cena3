@@ -8,7 +8,7 @@
 import Foundation
 
 struct NutritionInfo: Identifiable, Codable, Equatable {
-    let id: UUID
+    let id: String
     var calories: Double // カロリー（kcal）
     var protein: Double // タンパク質（g）
     var fat: Double // 脂質（g）
@@ -16,7 +16,7 @@ struct NutritionInfo: Identifiable, Codable, Equatable {
     var sodium: Double // 食塩相当量（g）
     
     init(
-        id: UUID = UUID(),
+        id: String = UUID().uuidString,
         calories: Double = 0,
         protein: Double = 0,
         fat: Double = 0,

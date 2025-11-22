@@ -55,7 +55,7 @@ struct MealSuggestionView: View {
                                 }
                                 .frame(maxWidth: .infinity)
                                 .padding()
-                                .background(Color.green)
+                                .background(Color.brown.opacity(0.7))
                                 .foregroundColor(.white)
                                 .cornerRadius(12)
                             }
@@ -84,7 +84,7 @@ struct MealSuggestionView: View {
                             Image(systemName: showConditions ? "chevron.up" : "chevron.down")
                         }
                         .font(.subheadline)
-                        .foregroundColor(.blue)
+                        .foregroundColor(.black)
                         .padding()
                     }
                     

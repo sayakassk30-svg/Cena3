@@ -19,14 +19,16 @@ struct HomeView: View {
                     // ヘッダー
                     HStack {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("Cena")
-                                .font(.title)
-                                .fontWeight(.bold)
+                            Text("献立 きゅん")
+                                .font(.custom("Mamelon", size: 25)) // 実際のフォントファイル名を使用
+                                .foregroundColor(Color(red: 0.9, green: 0.4, blue: 0.6)) // ダスティピンク
+                              
                             Text(formatDate(Date()))
                                 .font(.subheadline)
                                 .foregroundColor(.secondary)
                         }
                         Spacer()
+
                     }
                     .padding(.horizontal)
                     

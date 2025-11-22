@@ -61,13 +61,49 @@ class NutritionDatabase: NutritionDatabaseProtocol {
     }
     
     private func loadFoods() {
-        guard let url = Bundle.main.url(forResource: fileName, withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let foodsData = try? JSONDecoder().decode(FoodsData.self, from: data) else {
-            print("Warning: Could not load foods.json. Using empty database.")
+        // ファイルURLの取得を試行
+        guard let url = Bundle.main.url(forResource: fileName, withExtension: "json") else {
+            print("Error: Could not find foods.json in Bundle.")
+            print("Bundle path: \(Bundle.main.bundlePath)")
+            print("Resource path: \(Bundle.main.resourcePath ?? "nil")")
+            // デバッグ用: Bundle内のすべてのリソースを確認
+            if let resourcePath = Bundle.main.resourcePath {
+                let fileManager = FileManager.default
+                if let contents = try? fileManager.contentsOfDirectory(atPath: resourcePath) {
+                    print("Available resources: \(contents)")
+                }
+            }
             return
         }
-        self.foods = foodsData.foods
+        
+        // データの読み込みを試行
+        guard let data = try? Data(contentsOf: url) else {
+            print("Error: Could not read data from foods.json at \(url.path)")
+            return
+        }
+        
+        // JSONのデコードを試行
+        do {
+            let foodsData = try JSONDecoder().decode(FoodsData.self, from: data)
+            self.foods = foodsData.foods
+            print("Successfully loaded \(foods.count) foods from foods.json")
+        } catch {
+            print("Error: Could not decode foods.json: \(error)")
+            if let decodingError = error as? DecodingError {
+                switch decodingError {
+                case .keyNotFound(let key, let context):
+                    print("Missing key: \(key.stringValue) at \(context.codingPath)")
+                case .typeMismatch(let type, let context):
+                    print("Type mismatch: expected \(type) at \(context.codingPath)")
+                case .valueNotFound(let type, let context):
+                    print("Value not found: \(type) at \(context.codingPath)")
+                case .dataCorrupted(let context):
+                    print("Data corrupted at \(context.codingPath): \(context.debugDescription)")
+                @unknown default:
+                    print("Unknown decoding error")
+                }
+            }
+        }
     }
     
     private func convertToGrams(amount: Double, unit: String) -> Double {

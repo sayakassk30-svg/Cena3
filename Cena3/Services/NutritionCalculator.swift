@@ -56,6 +56,7 @@ class NutritionCalculator: NutritionCalculatorProtocol {
         
         guard let food = foodItem else {
             // 材料が見つからない場合はnilを返す（エラーハンドリングは呼び出し側で）
+            print("🔥みつからないよ")
             return nil
         }
         

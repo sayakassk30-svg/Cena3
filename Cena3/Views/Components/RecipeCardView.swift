@@ -19,7 +19,8 @@ struct RecipeCardView: View {
                     .fill(Color.gray.opacity(0.3))
                     .frame(height: 150)
                     .overlay(
-                        Image(systemName: "photo")
+                        //Image(systemName: "photo")
+                        Image("oyakodon")
                             .font(.system(size: 40))
                             .foregroundColor(.gray)
                     )

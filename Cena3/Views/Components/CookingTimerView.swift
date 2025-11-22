@@ -13,9 +13,11 @@ struct CookingTimerView: View {
     @State private var timeRemaining: Int
     @State private var isRunning: Bool = false
     @State private var timer: Timer?
+    var onStop: (() -> Void)? = nil
     
-    init(duration: Int) {
+    init(duration: Int, onStop: (() -> Void)? = nil) {
         self.duration = duration
+        self.onStop = onStop
         _timeRemaining = State(initialValue: duration)
     }
     
@@ -38,7 +40,7 @@ struct CookingTimerView: View {
                 }) {
                     Image(systemName: isRunning ? "pause.circle.fill" : "play.circle.fill")
                         .font(.system(size: 40))
-                        .foregroundColor(.blue)
+                        .foregroundColor(.yellow)
                 }
                 
                 Button(action: {
@@ -51,10 +53,10 @@ struct CookingTimerView: View {
             }
         }
         .padding()
-        .background(Color.blue.opacity(0.1))
+        .background(Color.yellow.opacity(0.1))
         .cornerRadius(16)
         .onDisappear {
-            timer?.invalidate()
+            stopTimer()
         }
     }
     
@@ -78,6 +80,12 @@ struct CookingTimerView: View {
         isRunning = false
         timer?.invalidate()
         timeRemaining = duration
+    }
+    
+    private func stopTimer() {
+        isRunning = false
+        timer?.invalidate()
+        onStop?()
     }
     
     private func timerFinished() {

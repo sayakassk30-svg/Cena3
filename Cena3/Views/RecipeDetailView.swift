@@ -23,7 +23,8 @@ struct RecipeDetailView: View {
                     .fill(Color.gray.opacity(0.3))
                     .frame(height: 250)
                     .overlay(
-                        Image(systemName: "photo")
+                        //Image(systemName: "photo")
+                        Image("oyakodon")
                             .font(.system(size: 60))
                             .foregroundColor(.gray)
                     )
@@ -108,7 +109,7 @@ struct RecipeDetailView: View {
                                 .font(.headline)
                                 .foregroundColor(.white)
                                 .frame(width: 30, height: 30)
-                                .background(Color.blue)
+                                .background(Color.yellow.opacity(0.5))
                                 .clipShape(Circle())
                             
                             VStack(alignment: .leading, spacing: 4) {
@@ -139,7 +140,7 @@ struct RecipeDetailView: View {
                         .foregroundColor(.white)
                         .frame(maxWidth: .infinity)
                         .padding()
-                        .background(Color.green)
+                        .background(Color.brown)
                         .cornerRadius(12)
                 }
                 .padding(.horizontal)
