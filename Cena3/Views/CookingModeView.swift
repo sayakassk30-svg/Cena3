@@ -96,6 +96,7 @@ struct CookingModeView: View {
                         // タイマー
                         if let timerDuration = step.timerDuration {
                             CookingTimerView(duration: timerDuration)
+                                .id("\(currentStepIndex)-\(timerDuration)")
                         }
                     }
                 }
@@ -111,7 +112,7 @@ struct CookingModeView: View {
                 }) {
                     HStack {
                         Image(systemName: "chevron.left")
-                        //Text("前へ")
+                        Text("前へ")
                     }
                     .frame(maxWidth: .infinity)
                     .padding()
@@ -137,8 +138,7 @@ struct CookingModeView: View {
                     .padding()
                     .background(Color.brown.opacity(0.9))
                     .foregroundColor(.white)
-                    //.cornerRadius(12)
-                    .clipShape(Circle())
+                    .cornerRadius(12)
                 }
             }
             .padding()
